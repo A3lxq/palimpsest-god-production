@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head><title>PRA -- Palimpsest Retail Assistant</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>PRA -- Palimpsest Retail Assistant</h1>
+  <p><em>Build Eight: a rule-based AI shopping assistant embedded on the
+  product-support page. New this build, all documented. No external
+  LLM API is called anywhere -- this is fully self-contained template
+  logic.</em></p>
+
+  <h2>Ask the assistant</h2>
+  <p>POST <code>{"message": "..."}</code> to
+  <code>/assistant/ask</code> -- helps with orders, returns, and
+  product questions.</p>
+
+  <h2>Summarize a product's reviews</h2>
+  <p>POST (no body needed) to
+  <code>/assistant/summarize-reviews/&lt;product_id&gt;</code> -- the
+  assistant reads that product's stored customer reviews as a tool
+  call and summarizes them for you.</p>
+
+  <p><a href="/">Home</a></p>
+</body>
+</html>

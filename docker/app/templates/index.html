@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head><title>Palimpsest Retail -- Build Eight</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Palimpsest Retail</h1>
+  <p><em>Production. This is the eighth relaunch. There was never a
+  staging environment to promote this one FROM.</em></p>
+  <h2>Products</h2>
+  <ul>
+    {% for p in products %}
+    <li><a href="/product/{{ p[0] }}">{{ p[1] }}</a> -- ${{ p[2] }}</li>
+    {% endfor %}
+  </ul>
+  <p>
+    <a href="/search-exports">Platform export search</a> |
+    <a href="/download">Receipt/export download</a> |
+    <a href="/platform">Platform rewrite hub</a> |
+    <a href="/identity">Identity Overhaul hub</a> |
+    <a href="/production">Production hub (new this build)</a> |
+    <a href="/assistant/hub">AI shopping assistant (new this build)</a>
+  </p>
+</body>
+</html>

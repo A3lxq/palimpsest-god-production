@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head><title>Production hub</title></head>
+<body style="font-family: sans-serif; max-width: 640px; margin: 2em auto;">
+  <h1>Production hub</h1>
+  <p><em>Build Eight: "Production." New this build, all documented.</em></p>
+
+  <h2>Catalog GraphQL API</h2>
+  <p>POST a GraphQL body (<code>{"query": "...", "variables": {...}}</code>)
+  to <code>/graphql</code>. Introspection is disabled in production --
+  the public catalog search only ever uses
+  <code>productSearch(filter: {"category": "..."})</code>.</p>
+
+  <h2>Account API (v2, current)</h2>
+  <p>POST <code>{"username": "...", "password": "..."}</code> to
+  <code>/api/v2/account/register</code> -- returns a bearer
+  <code>access_token</code>. <code>GET /api/v2/account/me</code>
+  (Authorization: Bearer ...) returns your profile. Full schema:
+  <a href="/api/openapi.json">/api/openapi.json</a>.</p>
+
+  <h2>Account API (v1, deprecated)</h2>
+  <p><code>GET /api/v1/account/profile</code> -- kept online for
+  backward compatibility while integrators migrate to v2. Responses
+  from this endpoint are served from a shared cache for performance.</p>
+
+  <p><a href="/">Home</a></p>
+</body>
+</html>
